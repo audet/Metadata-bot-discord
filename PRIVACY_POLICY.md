@@ -1,6 +1,6 @@
 # Privacy Policy for Metadata Bot
 
-Last updated: 22/09/2024
+Last updated: 26/12/2026
 
 ## 1. Introduction
 
@@ -11,7 +11,8 @@ This Privacy Policy describes how Metadata Bot ("we", "us", or "our") collects, 
 We collect minimal user data:
 
 - Basic error logs.
-- Images and any embedded metadata when you react to an image with the :mag: emoji.
+- PNG images posted in channels the bot can see. They are checked automatically for embedded metadata.
+- Images, any embedded metadata and message text when you use a reaction or a command to request them.
 - Discord user ID.
 
 This information is used to:
@@ -22,9 +23,10 @@ This information is used to:
 
 ## 3. Data Storage and Retention
 
-- We do not store user data or message content.
-- Images and user IDs are processed in real-time and are not stored beyond the immediate processing required to fulfill your request.
-- Error logs are stored in a file solely for troubleshooting purposes.
+- We do not store images, metadata or message text.
+- Images and metadata are processed in real-time and are not stored beyond the immediate processing required to fulfill your request.
+- Error logs are stored in a file solely for troubleshooting purposes. They can include usernames, user IDs, server and channel names, and the file name of an image that could not be read.
+- If the metadata contains an AI model hash, only that hash is sent to the Civitai API to find a link to the model. No image, message or user information is sent.
 
 ## 4. User Rights
 
